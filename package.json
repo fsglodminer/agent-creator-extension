@@ -1,0 +1,33 @@
+{
+  "name": "create-user-agent",
+  "displayName": "Create User Agent",
+  "description": "Create VS Code Copilot custom agents in your user agents folder.",
+  "version": "0.1.0",
+  "publisher": "isaac",
+  "engines": {
+    "vscode": "^1.100.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "main": "./src/extension.js",
+  "activationEvents": [
+    "onCommand:agentCreator.createUserAgent"
+  ],
+  "contributes": {
+    "commands": [
+      {
+        "command": "agentCreator.createUserAgent",
+        "title": "Create: User Agent"
+      }
+    ],
+    "chatPromptFiles": [
+      {
+        "path": "./prompts/create-agent.prompt.md"
+      }
+    ]
+  },
+  "scripts": {
+    "test": "node --test"
+  }
+}
